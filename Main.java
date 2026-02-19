@@ -1,6 +1,6 @@
+import controller.*;
 import model.*;
 import view.*;
-import controller.*;
 
 public class Main {
     public static void main(String[] args){
@@ -23,4 +23,4 @@ public class Main {
         frame.showView("OWNER"); // เปลี่ยนตาม role
     }
 }
-//5555
+//555
